@@ -1,0 +1,50 @@
+.profileContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.bioInfo {
+  display: flex;
+  align-items: center;
+  column-gap: 30px;
+}
+
+.profileImg {
+  border-radius: 50%;
+  cursor: pointer;
+  inline-size: 120px;
+  aspect-ratio: 1/1;
+}
+
+.profileTitle {
+  display: flex;
+  align-items: center;
+  column-gap: 17px;
+}
+
+.profileName { 
+  font-weight: 500;
+  font-size: 42px; 
+  line-height: 48px; 
+  text-overflow: ellipsis;
+}
+
+.profileInfo {
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+}
+
+.profileDescription {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+}
+
+.buttonContainer {
+  display: flex;
+  align-items: self-end;
+  padding-top: 10px;
+}

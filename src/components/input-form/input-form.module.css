@@ -1,0 +1,14 @@
+.input {
+  inline-size: 100%;
+  block-size: 47px;
+  border: 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+  font-size: 14px;
+  line-height: 18px;
+  padding: 10px 0 0;
+  margin-bottom: 10px;
+}
+
+.input:focus {
+  outline: none;
+}

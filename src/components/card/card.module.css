@@ -1,0 +1,39 @@
+.cardContainer {
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #fff;
+  inline-size: 282px;
+}
+
+.imgContainer {
+  position: relative;
+  inline-size: 100%;
+}
+
+.imgCard {
+  height: 282px;
+  object-fit: cover;
+  cursor: pointer;
+  inline-size: 100%; 
+}
+
+.footerCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 20px;
+}
+
+.cardDescription {
+  max-width: 220px; 
+  overflow: hidden;
+  color: #000;
+  font-weight: 900;
+  font-size: 24px;
+  line-height: 29px; 
+  text-overflow: ellipsis; 
+  white-space: nowrap;
+}
+

@@ -1,0 +1,19 @@
+.buttonForm {
+  inline-size: 100%;
+  block-size: 50px;
+  color: white;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2px;
+  background-color: black;
+  border: none;
+}
+
+.buttonForm:disabled {
+  background-color: white;
+  color: gray;
+  border: 1px solid gray;
+  cursor: not-allowed;
+}

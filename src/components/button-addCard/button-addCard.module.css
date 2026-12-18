@@ -1,0 +1,14 @@
+.plusSvg {
+  inline-size: 22px;
+  block-size: 22px;
+}
+
+.buttonAddCard {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid #fff;
+  border-radius: 2px;
+  inline-size: 150px;
+  block-size: 50px;
+}

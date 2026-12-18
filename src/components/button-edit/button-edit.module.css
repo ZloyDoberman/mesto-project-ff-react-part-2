@@ -1,0 +1,10 @@
+.buttonEdit {
+  border: 1px solid #FFF;
+  inline-size: 24px;
+  block-size: 24px;
+}
+
+.pencilSvg {
+  inline-size: 10px;
+  block-size: 10px;
+}

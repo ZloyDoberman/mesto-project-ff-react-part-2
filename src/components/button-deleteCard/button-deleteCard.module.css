@@ -1,0 +1,13 @@
+.buttonDelete {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  border: none;
+  inline-size: 18px;
+  block-size: 19px;
+}
+
+.trashSvg {
+  inline-size: 18px;
+  block-size: 19px;
+}
