@@ -11,7 +11,7 @@ import styles from "./profile.module.css";
 export const Profile = () => {
   const name = useUserInfo((state) => state.nameUser);
   const description = useUserInfo((state) => state.descriptionUser);
-  const [urlImage, setUrlImg] = useState<string>(defaultImage);
+  const [urlImage] = useState<string>(defaultImage);
 
   const [isModalOpenAddCard, setIsModalAddCard] = useState<boolean>(false);
   const [addCardFormKey, setAddCardFormKey] = useState<number>(0);
