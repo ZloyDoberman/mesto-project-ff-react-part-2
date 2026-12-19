@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useUserInfo } from "../../store/store";
-import { ButtonAddCard } from "../button-addCard/button-addCard";
+import { ButtonAddCard } from "../button-add-card/button-add-card";
 import { ButtonEdit } from "../button-edit/button-edit";
 import { FormAddCard } from "../form-add-card/form-add-card";
 import { FormEditProfile } from "../form-edit-profile/form-edit-profile";

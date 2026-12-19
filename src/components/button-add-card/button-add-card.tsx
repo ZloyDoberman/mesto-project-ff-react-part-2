@@ -1,5 +1,5 @@
 import plus from "../../assets/plus.svg?no-inline";
-import styles from "./button-addCard.module.css";
+import styles from "./button-add-card.module.css";
 
 type ButtonAddCardProps = {
   onClick: () => void;

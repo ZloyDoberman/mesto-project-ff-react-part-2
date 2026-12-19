@@ -9,4 +9,5 @@ export default defineConfig({
     host: "127.0.0.1",
     open: true,
   },
+  base: "/mesto-project-ff-react-part-2/",
 });
