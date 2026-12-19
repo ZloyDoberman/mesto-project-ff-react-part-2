@@ -20,13 +20,13 @@ export const PlaceList = () => {
   };
   return (
     <section className={styles.placeList}>
-      {cards.map((item, index) => {
+      {cards.map((item) => {
         return (
           <Card
             id={item.id}
             name={item.name}
             link={item.link}
-            key={`${item.name} ${index}`}
+            key={item.id}
             onClick={() => openCard(item)}
           />
         );
