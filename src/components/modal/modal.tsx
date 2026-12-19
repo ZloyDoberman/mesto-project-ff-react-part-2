@@ -1,5 +1,5 @@
 import { useEffect, useRef, type ReactNode } from "react";
-import { ButtonCloseModal } from "../button-close-modal/botton-close-modal";
+import { ButtonCloseModal } from "../button-close-modal/button-close-modal";
 import styles from "./modal.module.css";
 
 type ModalProps = {

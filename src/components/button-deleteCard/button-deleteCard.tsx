@@ -1,4 +1,4 @@
-import trash from "../../assets/Trash(1).svg?no-inline";
+import trash from "../../assets/trash.svg?no-inline";
 import styles from "./button-deleteCard.module.css";
 
 type TButtonDeleteCard = {

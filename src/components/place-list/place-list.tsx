@@ -27,6 +27,7 @@ export const PlaceList = () => {
             name={item.name}
             link={item.link}
             key={item.id}
+            isLiked={item.isLiked}
             onOpenCard={() => openCard(item)}
           />
         );

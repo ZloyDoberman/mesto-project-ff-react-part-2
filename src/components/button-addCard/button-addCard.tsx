@@ -1,4 +1,4 @@
-import plus from "../../assets/Vector (1).svg?no-inline";
+import plus from "../../assets/plus.svg?no-inline";
 import styles from "./button-addCard.module.css";
 
 type ButtonAddCardProps = {

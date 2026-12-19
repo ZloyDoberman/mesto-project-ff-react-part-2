@@ -1,4 +1,4 @@
-import pencil from "../../assets/Vector.svg?no-inline";
+import pencil from "../../assets/pencil.svg?no-inline";
 import styles from "./button-edit.module.css";
 
 type ButtonEditProps = {

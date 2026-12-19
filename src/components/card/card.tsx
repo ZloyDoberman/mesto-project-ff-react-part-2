@@ -9,13 +9,14 @@ export type CardData = {
   id: string;
   name: string;
   link: string;
+  isLiked: boolean;
 };
 
 type Card = CardData & {
   onOpenCard: () => void;
 };
 
-export const Card = ({ id, name, link, onOpenCard }: Card) => {
+export const Card = ({ id, name, link, onOpenCard, isLiked }: Card) => {
   const [isLike, setIsLike] = useState<boolean>(false);
 
   const [openModalConfirm, setOpenModalConfirm] = useState<boolean>(false);
@@ -28,7 +29,7 @@ export const Card = ({ id, name, link, onOpenCard }: Card) => {
             type="button"
             className={styles.imgButton}
             onClick={onOpenCard}
-            aria-label={`Открыть карточку «${name}»`}
+            aria-label={`Открыть карточку "${name}"`}
           >
             <img
               src={link}
