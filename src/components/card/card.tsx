@@ -22,21 +22,28 @@ export const Card = ({ id, name, link, onOpenCard }: Card) => {
 
   return (
     <>
-      <div className={styles.cardContainer}>
+      <article className={styles.cardContainer}>
         <div className={styles.imgContainer}>
-          <img
-            src={link}
-            alt={`Фото ${name}`}
-            className={styles.imgCard}
+          <button
+            type="button"
+            className={styles.imgButton}
             onClick={onOpenCard}
-          />
+            aria-label={`Открыть карточку «${name}»`}
+          >
+            <img
+              src={link}
+              alt={`Фото ${name}`}
+              className={styles.imgCard}
+              onClick={onOpenCard}
+            />
+          </button>
           <ButtonDeleteCard onDelete={() => setOpenModalConfirm(true)} />
         </div>
         <div className={styles.footerCard}>
           <p className={styles.cardDescription}>{name}</p>
           <ButtonLike isLike={isLike} onClick={() => setIsLike((v) => !v)} />
         </div>
-      </div>
+      </article>
 
       <Modal
         isOpen={openModalConfirm}

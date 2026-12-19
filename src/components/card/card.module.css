@@ -5,6 +5,13 @@
   overflow: hidden;
   background-color: #fff;
   inline-size: 282px;
+  border: none;
+  transition: transform 0.3s ease;
+}
+
+.cardContainer:hover {
+  transform: translateY(-5px);
+  opacity: 1;
 }
 
 .imgContainer {
@@ -12,11 +19,19 @@
   inline-size: 100%;
 }
 
+.imgButton {
+  inline-size: 100%;
+  block-size: 100%;
+  padding: 0;
+  background: inherit;
+  border: none;
+}
+
 .imgCard {
   height: 282px;
   object-fit: cover;
   cursor: pointer;
-  inline-size: 100%; 
+  inline-size: 100%;
 }
 
 .footerCard {
@@ -27,13 +42,12 @@
 }
 
 .cardDescription {
-  max-width: 220px; 
+  max-width: 220px;
   overflow: hidden;
   color: #000;
   font-weight: 900;
   font-size: 24px;
-  line-height: 29px; 
-  text-overflow: ellipsis; 
+  line-height: 29px;
+  text-overflow: ellipsis;
   white-space: nowrap;
 }
-
