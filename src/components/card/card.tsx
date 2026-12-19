@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useCardStore } from "../../store/store";
-import { ButtonDeleteCard } from "../button-deleteCard/button-deleteCard";
+import { ButtonDeleteCard } from "../button-delete-card/button-delete-card";
 import { ButtonLike } from "../button-like/button-like";
 import { ConfirmDelete } from "../confirm-delete/confirm-delete";
 import { Modal } from "../modal/modal";

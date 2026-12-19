@@ -1,5 +1,5 @@
 import trash from "../../assets/trash.svg?no-inline";
-import styles from "./button-deleteCard.module.css";
+import styles from "./button-delete-card.module.css";
 
 type TButtonDeleteCard = {
   onDelete: () => void;
