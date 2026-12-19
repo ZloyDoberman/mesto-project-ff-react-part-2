@@ -1,11 +1,11 @@
 import { create } from "zustand";
-import type { TCard } from "../components/card/card";
+import type { CardData } from "../components/card/card";
 import { initialCards } from "../mock/mockCard";
 
 type TCardStore = {
-  cards: TCard[];
-  removeCard: (id: TCard["id"]) => void;
-  addCard: (card: TCard) => void;
+  cards: CardData[];
+  removeCard: (id: CardData["id"]) => void;
+  addCard: (card: CardData) => void;
 };
 
 type TUserInfo = {

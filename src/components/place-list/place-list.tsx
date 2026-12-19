@@ -1,16 +1,16 @@
 import { useState } from "react";
 import { useCardStore } from "../../store/store";
-import { Card, type TCard } from "../card/card";
+import { Card, type CardData } from "../card/card";
 import { FormCard } from "../form-card/form-card";
 import { Modal } from "../modal/modal";
 import styles from "./place-list.module.css";
 
 export const PlaceList = () => {
   const cards = useCardStore((state) => state.cards);
-  const [card, setCard] = useState<TCard | null>(null);
+  const [card, setCard] = useState<CardData | null>(null);
   const [openModal, setOpenModal] = useState<boolean>(false);
 
-  const openCard = (card: TCard) => {
+  const openCard = (card: CardData) => {
     setCard(card);
     setOpenModal(true);
   };
@@ -27,7 +27,7 @@ export const PlaceList = () => {
             name={item.name}
             link={item.link}
             key={item.id}
-            onClick={() => openCard(item)}
+            onOpenCard={() => openCard(item)}
           />
         );
       })}
