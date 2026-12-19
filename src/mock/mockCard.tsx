@@ -1,6 +1,6 @@
-import type { TCard } from "../components/card/card";
+import type { CardData } from "../components/card/card";
 
-export const initialCards: TCard[] = [
+export const initialCards: CardData[] = [
   {
     id: "1",
     name: "Архыз",
