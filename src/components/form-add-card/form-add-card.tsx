@@ -20,6 +20,7 @@ export const FormAddCard = ({ closeFormSubmit }: FormAddCardProps) => {
       id: crypto.randomUUID(),
       name: draftName,
       link: draftUrl,
+      isLiked: false,
     });
     closeFormSubmit();
   };
