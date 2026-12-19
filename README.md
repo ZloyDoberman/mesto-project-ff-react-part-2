@@ -105,6 +105,8 @@ npm run dev
 
 ## 📸 Демонстрация
 
+[**Ссылка на демонстрацию учебного проекта**](https://zloydoberman.github.io/mesto-project-ff-react-part-2/)
+
 ### Главный экран
 
 ![Список карточек мест](docs/screenshots/main.webp)
