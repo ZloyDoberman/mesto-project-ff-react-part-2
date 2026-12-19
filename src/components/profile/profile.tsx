@@ -1,5 +1,4 @@
 import { useState } from "react";
-import defaultImage from "../../assets/image.webp";
 import { useUserInfo } from "../../store/store";
 import { ButtonAddCard } from "../button-addCard/button-addCard";
 import { ButtonEdit } from "../button-edit/button-edit";
@@ -11,7 +10,7 @@ import styles from "./profile.module.css";
 export const Profile = () => {
   const name = useUserInfo((state) => state.nameUser);
   const description = useUserInfo((state) => state.descriptionUser);
-  const [urlImage] = useState<string>(defaultImage);
+  const avatar = useUserInfo((state) => state.avatar);
 
   const [isModalOpenAddCard, setIsModalAddCard] = useState<boolean>(false);
   const [addCardFormKey, setAddCardFormKey] = useState<number>(0);
@@ -41,7 +40,7 @@ export const Profile = () => {
     <section className={styles.profileContainer}>
       <div className={styles.bioInfo}>
         <img
-          src={urlImage}
+          src={avatar}
           alt="Фото пользователя"
           className={styles.profileImg}
         />

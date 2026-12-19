@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useCardStore } from "../../store/store";
 import { ButtonDeleteCard } from "../button-deleteCard/button-deleteCard";
 import { ButtonLike } from "../button-like/button-like";
 import { ConfirmDelete } from "../confirm-delete/confirm-delete";
@@ -17,9 +18,8 @@ type Card = CardData & {
 };
 
 export const Card = ({ id, name, link, onOpenCard, isLiked }: Card) => {
-  const [isLike, setIsLike] = useState<boolean>(false);
-
   const [openModalConfirm, setOpenModalConfirm] = useState<boolean>(false);
+  const toggleLike = useCardStore((state) => state.toggleLike);
 
   return (
     <>
@@ -31,18 +31,13 @@ export const Card = ({ id, name, link, onOpenCard, isLiked }: Card) => {
             onClick={onOpenCard}
             aria-label={`Открыть карточку "${name}"`}
           >
-            <img
-              src={link}
-              alt={`Фото ${name}`}
-              className={styles.imgCard}
-              onClick={onOpenCard}
-            />
+            <img src={link} alt={`Фото ${name}`} className={styles.imgCard} />
           </button>
           <ButtonDeleteCard onDelete={() => setOpenModalConfirm(true)} />
         </div>
         <div className={styles.footerCard}>
           <p className={styles.cardDescription}>{name}</p>
-          <ButtonLike isLike={isLike} onClick={() => setIsLike((v) => !v)} />
+          <ButtonLike isLike={isLiked} onClick={() => toggleLike(id)} />
         </div>
       </article>
 
