@@ -1,4 +1,4 @@
-import like from "../../assets/Heart.svg?no-inline";
+import like from "../../assets/heart.svg?no-inline";
 import styles from "./button-like.module.css";
 
 type TButtonLike = {

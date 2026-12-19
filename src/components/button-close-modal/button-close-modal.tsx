@@ -1,4 +1,4 @@
-import closeIcon from "../../assets/CloseIcon.svg?no-inline";
+import closeIcon from "../../assets/closeIcon.svg?no-inline";
 import styles from "./button-close-modal.module.css";
 
 type ButtonCloseModalProp = {
