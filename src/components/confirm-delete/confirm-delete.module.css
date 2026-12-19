@@ -8,3 +8,8 @@
 .title {
   font-size: 24px;
 }
+
+.buttonContainer {
+  display: flex;
+  column-gap: 10px;
+}

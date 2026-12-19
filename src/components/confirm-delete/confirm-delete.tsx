@@ -17,7 +17,10 @@ export const ConfirmDelete = ({ idCard, closeFormSubmit }: FormConfirm) => {
   return (
     <form className={styles.form} onSubmit={handleSubmit}>
       <p className={styles.title}>Вы уверены?</p>
-      <ButtonForm title="Удалить" />
+      <div className={styles.buttonContainer}>
+        <ButtonForm title="Удалить" />
+        <ButtonForm title="Отмена" type="button" onClick={closeFormSubmit} />
+      </div>
     </form>
   );
 };
