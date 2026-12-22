@@ -12,3 +12,29 @@
 .input:focus {
   outline: none;
 }
+
+.inputContainer {
+  inline-size: 100%;
+  block-size: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: start;
+}
+
+.errorContainer {
+  position: relative;
+  inline-size: 100%;
+}
+
+.inputError {
+  color: red;
+  font-size: 12px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  position: absolute;
+}
+
+.errorActive {
+  opacity: 1;
+}

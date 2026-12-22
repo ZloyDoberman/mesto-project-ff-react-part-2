@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useUserInfo } from "../../store/store";
+import { maxLength, required, validate } from "../../validate/validate";
 import { ButtonForm } from "../button-form/button-form";
 import { InputForm } from "../input-form/input-form";
 
@@ -18,14 +19,19 @@ export const FormEditProfile = ({
   const [draftDescription, setDraftDescription] = useState<string>(description);
   const editUserInfo = useUserInfo((state) => state.editUserInfo);
 
+  const nameError = validate(draftName, [required, maxLength(20)]);
+  const descriptionError = validate(draftDescription, [
+    required,
+    maxLength(20),
+  ]);
+
   const handleClickForm = (evt: React.SubmitEvent<HTMLFormElement>) => {
     evt.preventDefault();
     editUserInfo(draftName, draftDescription);
     closeFormSubmit();
   };
 
-  const buttonDisabled =
-    draftName.length === 0 || draftDescription.length === 0;
+  const buttonDisabled = Boolean(nameError || descriptionError);
 
   return (
     <form className="form" onSubmit={handleClickForm}>
@@ -38,6 +44,7 @@ export const FormEditProfile = ({
           onChange={(e) => setDraftName(e.target.value)}
           id="profile-name"
           name="profile-name"
+          errorMsg={nameError}
         />
         <InputForm
           type="text"
@@ -46,6 +53,7 @@ export const FormEditProfile = ({
           onChange={(e) => setDraftDescription(e.target.value)}
           id="profile-description"
           name="profile-description"
+          errorMsg={descriptionError}
         />
       </div>
       <ButtonForm title="Сохранить" disabled={buttonDisabled} />
